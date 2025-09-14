@@ -1,0 +1,349 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Comprehensive Cath Lab Medication Guide</title>
+    <style>
+        body { font-family: Arial, sans-serif; padding: 20px; }
+        h1 { text-align: center; margin-bottom: 30px; }
+        .search-container { text-align: center; margin-bottom: 20px; }
+        .search-container input { width: 80%; padding: 10px; font-size: 1em; }
+        .med-box { background-color: #f2f2f2; border-radius: 10px; padding: 20px; margin-bottom: 20px; box-shadow: 2px 2px 10px #ccc; }
+        .med-box h2 { margin-top: 0; }
+        .label { font-weight: bold; color: #333; }
+    </style>
+    <script>
+        function searchMeds() {
+            const input = document.getElementById("searchInput").value.toLowerCase();
+            const boxes = document.getElementsByClassName("med-box");
+            for (let box of boxes) {
+                box.style.display = box.innerText.toLowerCase().includes(input) ? "block" : "none";
+            }
+        }
+    </script>
+</head>
+<body>
+    <h1>Comprehensive Cath Lab Medication Guide</h1>
+    <div class="search-container">
+        <input type="text" id="searchInput" onkeyup="searchMeds()" placeholder="Search for a medication...">
+    </div>
+
+    <div class="med-box">
+        <h2>Heparin</h2>
+        <p><span class="label">Indication:</span> Anticoagulation for PCI, STEMI, radial access spasm prophylaxis.</p>
+        <p><span class="label">Contraindication:</span> Active bleeding, severe thrombocytopenia, HIT history.</p>
+        <p><span class="label">Administration:</span> IV bolus 60-70 units/kg (max 5000 units); Radial cocktail: 2500–3000 units intra-arterial.</p>
+        <p><span class="label">Concentration:</span> 1000 units/mL (vial), 5000 units/mL (flush).</p>
+        <p><span class="label">Antidote:</span> Protamine sulfate 1 mg per 100 units of heparin.</p>
+    </div>
+    
+    <div class="med-box">
+        <h2>Aspirin</h2>
+        <p><span class="label">Indication:</span> Antiplatelet for ACS, post-stent placement.</p>
+        <p><span class="label">Contraindication:</span> Active GI bleeding, aspirin allergy, severe asthma.</p>
+        <p><span class="label">Administration:</span> Loading dose: 325 mg PO; maintenance: 81–100 mg PO daily.</p>
+        <p><span class="label">Concentration:</span> 81 mg, 325 mg oral tablets.</p>
+        <p><span class="label">Antidote:</span> None specific; consider platelet transfusion.</p>
+    </div>
+    
+    <div class="med-box">
+        <h2>Plavix</h2>
+        <p><span class="label">Indication:</span> P2Y12 inhibitor for PCI, ACS, stroke.</p>
+        <p><span class="label">Contraindication:</span> Active bleeding, hypersensitivity.</p>
+        <p><span class="label">Administration:</span> 300–600 mg PO loading dose, 75 mg PO daily.</p>
+        <p><span class="label">Concentration:</span> 75 mg tablets.</p>
+        <p><span class="label">Antidote:</span> Platelet transfusion.</p>
+    </div>
+    
+    <div class="med-box">
+        <h2>Brilinta</h2>
+        <p><span class="label">Indication:</span> P2Y12 inhibitor for ACS patients undergoing PCI.</p>
+        <p><span class="label">Contraindication:</span> History of intracranial hemorrhage, severe hepatic impairment.</p>
+        <p><span class="label">Administration:</span> 180 mg PO loading, 90 mg PO BID maintenance.</p>
+        <p><span class="label">Concentration:</span> 90 mg tablets.</p>
+        <p><span class="label">Antidote:</span> Platelet transfusion.</p>
+    </div>
+    
+    <div class="med-box">
+        <h2>Integrilin</h2>
+        <p><span class="label">Indication:</span> GPIIb/IIIa inhibitor for STEMI, PCI, and acute stroke adjunct.</p>
+        <p><span class="label">Contraindication:</span> Active bleeding, thrombocytopenia, stroke within 30 days.</p>
+        <p><span class="label">Administration:</span> 180 mcg/kg IV bolus, then 2 mcg/kg/min infusion.</p>
+        <p><span class="label">Concentration:</span> 0.75 mg/mL (e.g., 20 mg/26.7 mL vial, 100 mL bags).</p>
+        <p><span class="label">Antidote:</span> Supportive; platelet transfusion.</p>
+    </div>
+    
+    <div class="med-box">
+        <h2>Verapamil</h2>
+        <p><span class="label">Indication:</span> Radial cocktail for arterial spasm, arrhythmias.</p>
+        <p><span class="label">Contraindication:</span> Severe hypotension, AV block, CHF.</p>
+        <p><span class="label">Administration:</span> 2.5–5 mg intra-arterial (radial); IV: 2.5–10 mg slow push.</p>
+        <p><span class="label">Concentration:</span> 2.5 mg/2 mL ampule.</p>
+        <p><span class="label">Antidote:</span> Calcium gluconate or calcium chloride.</p>
+    </div>
+    
+    <div class="med-box">
+        <h2>Milrinone</h2>
+        <p><span class="label">Indication:</span> Inotrope for cardiogenic shock, neuro vasospasm therapy.</p>
+        <p><span class="label">Contraindication:</span> Severe aortic stenosis, low preload.</p>
+        <p><span class="label">Administration:</span> Loading: 50 mcg/kg over 10 min; maintenance: 0.375–0.75 mcg/kg/min.</p>
+        <p><span class="label">Concentration:</span> 200 mcg/mL in D5W (premixed).</p>
+        <p><span class="label">Antidote:</span> Supportive (stop infusion).</p>
+    </div>
+    
+    <div class="med-box">
+        <h2>Nicardipine</h2>
+        <p><span class="label">Indication:</span> Acute hypertension, vasospasm (especially neuro).</p>
+        <p><span class="label">Contraindication:</span> Aortic stenosis, advanced heart block without pacer.</p>
+        <p><span class="label">Administration:</span> IV infusion 5 mg/hr, titrate q15min up to 15 mg/hr.</p>
+        <p><span class="label">Concentration:</span> 0.1 mg/mL (e.g., 25 mg in 250 mL).</p>
+        <p><span class="label">Antidote:</span> Supportive, IV fluids, vasopressors.</p>
+    </div>
+    
+    <div class="med-box">
+        <h2>Clevidipine</h2>
+        <p><span class="label">Indication:</span> Rapid blood pressure control (intra-procedural).</p>
+        <p><span class="label">Contraindication:</span> Soy/egg allergy, aortic stenosis.</p>
+        <p><span class="label">Administration:</span> 1–2 mg/hr IV infusion, titrate q2min up to 16 mg/hr.</p>
+        <p><span class="label">Concentration:</span> 0.5 mg/mL (50 mg/100 mL).</p>
+        <p><span class="label">Antidote:</span> Supportive.</p>
+    </div>
+    
+    <div class="med-box">
+        <h2>Nitroglycerin</h2>
+        <p><span class="label">Indication:</span> Chest pain, coronary vasodilation, radial cocktail.</p>
+        <p><span class="label">Contraindication:</span> Hypotension, PDE5 inhibitors (Viagra, Cialis), RV infarct.</p>
+        <p><span class="label">Administration:</span> IV infusion: 5 mcg/min start; Radial: 100–200 mcg IA.</p>
+        <p><span class="label">Concentration:</span> 50 mg/250 mL (200 mcg/mL).</p>
+        <p><span class="label">Antidote:</span> IV fluids, Trendelenburg, pressors.</p>
+    </div>
+    
+    <div class="med-box">
+        <h2>Alteplase</h2>
+        <p><span class="label">Indication:</span> Ischemic stroke, PE, STEMI (rare in Cath Lab now).</p>
+        <p><span class="label">Contraindication:</span> Active bleeding, recent surgery, ICH history.</p>
+        <p><span class="label">Administration:</span> Stroke: 0.9 mg/kg (max 90 mg); 10% bolus, rest over 60 min.</p>
+        <p><span class="label">Concentration:</span> 100 mg vial (reconstituted to 1 mg/mL).</p>
+        <p><span class="label">Antidote:</span> Cryoprecipitate, aminocaproic acid.</p>
+    </div>
+    
+    <div class="med-box">
+        <h2>Tenecteplase</h2>
+        <p><span class="label">Indication:</span> STEMI thrombolytic (alternative to PCI), off-label for stroke.</p>
+        <p><span class="label">Contraindication:</span> Same as alteplase.</p>
+        <p><span class="label">Administration:</span> Weight-based IV bolus (e.g., 50 mg if >90 kg).</p>
+        <p><span class="label">Concentration:</span> 50 mg vial, reconstituted.</p>
+        <p><span class="label">Antidote:</span> Same as alteplase.</p>
+    </div>
+    
+    <div class="med-box">
+        <h2>Phenylephrine</h2>
+        <p><span class="label">Indication:</span> Hypotension, especially neurogenic or anesthesia-induced.</p>
+        <p><span class="label">Contraindication:</span> Severe hypertension, bradycardia.</p>
+        <p><span class="label">Administration:</span> Bolus 50–200 mcg IV or infusion 0.1–1.5 mcg/kg/min.</p>
+        <p><span class="label">Concentration:</span> 10 mg/mL (dilute to 100 mcg/mL).</p>
+        <p><span class="label">Antidote:</span> Stop drug, supportive care.</p>
+    </div>
+    
+    <div class="med-box">
+        <h2>Norepinephrine</h2>
+        <p><span class="label">Indication:</span> Vasopressor for shock (septic, cardiogenic).</p>
+        <p><span class="label">Contraindication:</span> Uncontrolled HTN, mesenteric/limb ischemia.</p>
+        <p><span class="label">Administration:</span> 2–30 mcg/min IV infusion.</p>
+        <p><span class="label">Concentration:</span> 4 mg/250 mL (16 mcg/mL).</p>
+        <p><span class="label">Antidote:</span> Phentolamine for extravasation.</p>
+    </div>
+    
+    <div class="med-box">
+        <h2>Mannitol</h2>
+        <p><span class="label">Indication:</span> Elevated ICP, rhabdomyolysis prophylaxis.</p>
+        <p><span class="label">Contraindication:</span> Anuria, pulmonary edema, severe dehydration.</p>
+        <p><span class="label">Administration:</span> 0.25–1 g/kg IV over 30–60 min.</p>
+        <p><span class="label">Concentration:</span> 20% solution (200 mg/mL).</p>
+        <p><span class="label">Antidote:</span> Supportive, diuresis.</p>
+    </div>
+    
+    <div class="med-box">
+        <h2>3% Hypertonic Saline</h2>
+        <p><span class="label">Indication:</span> Elevated ICP, cerebral edema.</p>
+        <p><span class="label">Contraindication:</span> Hypernatremia, fluid overload, CHF.</p>
+        <p><span class="label">Administration:</span> Bolus 250–500 mL or infusion.</p>
+        <p><span class="label">Concentration:</span> 513 mEq/L Na+, 3% NaCl.</p>
+        <p><span class="label">Antidote:</span> Stop infusion, correct sodium slowly.</p>
+    </div>
+    
+    <div class="med-box">
+        <h2>Rocuronium</h2>
+        <p><span class="label">Indication:</span> Paralysis for intubation.</p>
+        <p><span class="label">Contraindication:</span> Hypersensitivity, difficult airway without airway secured.</p>
+        <p><span class="label">Administration:</span> 0.6–1.2 mg/kg IV push.</p>
+        <p><span class="label">Concentration:</span> 10 mg/mL.</p>
+        <p><span class="label">Antidote:</span> Sugammadex (preferred), neostigmine + glycopyrrolate.</p>
+    </div>
+    
+</body>
+</html>
+
+        <div class="med-box">
+            <h2>Propofol</h2>
+            <p><span class="label">Indication:</span> Sedation for intubation or conscious sedation during Cath lab procedures.</p>
+            <p><span class="label">Contraindication:</span> Egg/soy allergy, hypotension, hemodynamic instability.</p>
+            <p><span class="label">Administration:</span> Initial: 5–50 mcg/kg/min IV infusion.</p>
+            <p><span class="label">Concentration:</span> 10 mg/mL (1% solution).</p>
+            <p><span class="label">Antidote:</span> Supportive; stop infusion, airway management.</p>
+        </div>
+        
+        <div class="med-box">
+            <h2>Midazolam</h2>
+            <p><span class="label">Indication:</span> Short-acting benzodiazepine for sedation.</p>
+            <p><span class="label">Contraindication:</span> Severe respiratory depression, acute narrow-angle glaucoma.</p>
+            <p><span class="label">Administration:</span> 1–5 mg IV push slowly over 2 mins; titrate to effect.</p>
+            <p><span class="label">Concentration:</span> 1 mg/mL or 5 mg/mL.</p>
+            <p><span class="label">Antidote:</span> Flumazenil 0.2 mg IV.</p>
+        </div>
+        
+        <div class="med-box">
+            <h2>Fentanyl</h2>
+            <p><span class="label">Indication:</span> Pain control and sedation during procedures.</p>
+            <p><span class="label">Contraindication:</span> Severe respiratory depression, MAOI use within 14 days.</p>
+            <p><span class="label">Administration:</span> IV push: 25–100 mcg q15–30 mins PRN; infusion: 1–2 mcg/kg/hr.</p>
+            <p><span class="label">Concentration:</span> 50 mcg/mL.</p>
+            <p><span class="label">Antidote:</span> Naloxone 0.1–0.2 mg IV.</p>
+        </div>
+        
+        <div class="med-box">
+            <h2>Levetiracetam</h2>
+            <p><span class="label">Indication:</span> Seizure prophylaxis in neuro cases.</p>
+            <p><span class="label">Contraindication:</span> Hypersensitivity to drug.</p>
+            <p><span class="label">Administration:</span> 500–1500 mg IV over 15 mins.</p>
+            <p><span class="label">Concentration:</span> 100 mg/mL.</p>
+            <p><span class="label">Antidote:</span> Supportive care.</p>
+        </div>
+        
+        <div class="med-box">
+            <h2>Nimodipine</h2>
+            <p><span class="label">Indication:</span> Prevention of cerebral vasospasm in subarachnoid hemorrhage.</p>
+            <p><span class="label">Contraindication:</span> Severe hypotension.</p>
+            <p><span class="label">Administration:</span> 60 mg PO q4h x 21 days.</p>
+            <p><span class="label">Concentration:</span> 30 mg/10 mL oral solution (DO NOT give IV).</p>
+            <p><span class="label">Antidote:</span> IV fluids, vasopressors.</p>
+        </div>
+        
+        <div class="med-box">
+            <h2>Dexamethasone</h2>
+            <p><span class="label">Indication:</span> Cerebral edema, allergic reaction, anti-inflammatory.</p>
+            <p><span class="label">Contraindication:</span> Systemic fungal infections, caution in GI bleed.</p>
+            <p><span class="label">Administration:</span> 4–10 mg IV push.</p>
+            <p><span class="label">Concentration:</span> 4 mg/mL.</p>
+            <p><span class="label">Antidote:</span> None; supportive.</p>
+        </div>
+        
+        <div class="med-box">
+            <h2>Eliquis</h2>
+            <p><span class="label">Indication:</span> AFib, DVT/PE prophylaxis or treatment.</p>
+            <p><span class="label">Contraindication:</span> Active bleeding, severe hepatic impairment.</p>
+            <p><span class="label">Administration:</span> 2.5–5 mg PO BID.</p>
+            <p><span class="label">Concentration:</span> 2.5 mg, 5 mg tablets.</p>
+            <p><span class="label">Antidote:</span> Andexanet alfa (Andexxa).</p>
+        </div>
+        
+        <div class="med-box">
+            <h2>Lovenox</h2>
+            <p><span class="label">Indication:</span> ACS, DVT prophylaxis/treatment.</p>
+            <p><span class="label">Contraindication:</span> Active bleeding, renal failure (CrCl <30), HIT.</p>
+            <p><span class="label">Administration:</span> 1 mg/kg SC q12h or 30–40 mg SC q12–24h prophylaxis.</p>
+            <p><span class="label">Concentration:</span> 30, 40, 60, 80, 100 mg prefilled syringes.</p>
+            <p><span class="label">Antidote:</span> Protamine sulfate (partial reversal).</p>
+        </div>
+        
+        <div class="med-box">
+            <h2>Coumadin (Warfarin)</h2>
+            <p><span class="label">Indication:</span> Chronic anticoagulation (AFib, mechanical valves).</p>
+            <p><span class="label">Contraindication:</span> Pregnancy, active bleeding, hepatic dysfunction.</p>
+            <p><span class="label">Administration:</span> 2–10 mg PO daily; titrated by INR.</p>
+            <p><span class="label">Concentration:</span> 1–10 mg tablets.</p>
+            <p><span class="label">Antidote:</span> Vitamin K, FFP, PCC (Kcentra).</p>
+        </div>
+        
+        <div class="med-box">
+            <h2>Nitroprusside</h2>
+            <p><span class="label">Indication:</span> Hypertensive crisis, controlled hypotension during PCI.</p>
+            <p><span class="label">Contraindication:</span> Compensatory HTN (e.g., AV shunt), increased ICP.</p>
+            <p><span class="label">Administration:</span> Start at 0.3 mcg/kg/min IV; titrate to max 10 mcg/kg/min.</p>
+            <p><span class="label">Concentration:</span> 50 mg/250 mL (200 mcg/mL).</p>
+            <p><span class="label">Antidote:</span> Sodium thiosulfate for cyanide toxicity.</p>
+        </div>
+        
+        <div class="med-box">
+            <h2>Atropine</h2>
+            <p><span class="label">Indication:</span> Symptomatic bradycardia, vagal reaction.</p>
+            <p><span class="label">Contraindication:</span> Tachycardia, glaucoma, obstructive uropathy.</p>
+            <p><span class="label">Administration:</span> 0.5–1 mg IV push q3–5 min (max 3 mg).</p>
+            <p><span class="label">Concentration:</span> 0.1 mg/mL (1 mg/10 mL syringe).</p>
+            <p><span class="label">Antidote:</span> None specific; supportive.</p>
+        </div>
+        
+        <div class="med-box">
+            <h2>Effient</h2>
+            <p><span class="label">Indication:</span> P2Y12 inhibitor for PCI.</p>
+            <p><span class="label">Contraindication:</span> Stroke/TIA history, active bleeding.</p>
+            <p><span class="label">Administration:</span> 60 mg PO loading; 10 mg daily maintenance.</p>
+            <p><span class="label">Concentration:</span> 5 mg, 10 mg tablets.</p>
+            <p><span class="label">Antidote:</span> Platelet transfusion.</p>
+        </div>
+        
+        <div class="med-box">
+            <h2>Angiomax (Bivalirudin)</h2>
+            <p><span class="label">Indication:</span> Anticoagulation during PCI (HIT patients).</p>
+            <p><span class="label">Contraindication:</span> Active bleeding.</p>
+            <p><span class="label">Administration:</span> 0.75 mg/kg bolus, then 1.75 mg/kg/hr infusion.</p>
+            <p><span class="label">Concentration:</span> 250 mg/50 mL vial (5 mg/mL).</p>
+            <p><span class="label">Antidote:</span> None; short half-life.</p>
+        </div>
+        
+        <div class="med-box">
+            <h2>Adenosine (for SVT)</h2>
+            <p><span class="label">Indication:</span> Conversion of SVT to sinus rhythm.</p>
+            <p><span class="label">Contraindication:</span> 2nd/3rd degree AV block, asthma.</p>
+            <p><span class="label">Administration:</span> 6 mg rapid IV push; repeat 12 mg x2.</p>
+            <p><span class="label">Concentration:</span> 3 mg/mL (6 mg/2 mL).</p>
+            <p><span class="label">Antidote:</span> Self-limiting due to short half-life.</p>
+        </div>
+        
+        <div class="med-box">
+            <h2>Adenosine (for coronary vasodilation/FFR)</h2>
+            <p><span class="label">Indication:</span> Pharmacologic stress during FFR.</p>
+            <p><span class="label">Contraindication:</span> Same as above.</p>
+            <p><span class="label">Administration:</span> 140 mcg/kg/min IV infusion for 2–4 mins.</p>
+            <p><span class="label">Concentration:</span> 3 mg/mL.</p>
+            <p><span class="label">Antidote:</span> Self-limiting.</p>
+        </div>
+        
+        <div class="med-box">
+            <h2>Dopamine</h2>
+            <p><span class="label">Indication:</span> Shock, bradycardia refractory to atropine.</p>
+            <p><span class="label">Contraindication:</span> Tachyarrhythmias, pheochromocytoma.</p>
+            <p><span class="label">Administration:</span> 2–20 mcg/kg/min IV infusion.</p>
+            <p><span class="label">Concentration:</span> 400 mg/250 mL (1600 mcg/mL).</p>
+            <p><span class="label">Antidote:</span> Phentolamine (for extravasation).</p>
+        </div>
+        
+        <div class="med-box">
+            <h2>Dobutamine</h2>
+            <p><span class="label">Indication:</span> Inotrope for low-output heart failure.</p>
+            <p><span class="label">Contraindication:</span> Hypertrophic cardiomyopathy with obstruction.</p>
+            <p><span class="label">Administration:</span> 2–20 mcg/kg/min IV infusion.</p>
+            <p><span class="label">Concentration:</span> 500 mg/250 mL (2000 mcg/mL).</p>
+            <p><span class="label">Antidote:</span> Supportive; stop infusion.</p>
+        </div>
+        
+        <div class="med-box">
+            <h2>Fentanyl drip</h2>
+            <p><span class="label">Indication:</span> Continuous analgesia in intubated/sedated patients.</p>
+            <p><span class="label">Contraindication:</span> Respiratory depression, allergy.</p>
+            <p><span class="label">Administration:</span> 1–2 mcg/kg/hr infusion.</p>
+            <p><span class="label">Concentration:</span> Typically 50 mcg/mL in 100–250 mL bag.</p>
+            <p><span class="label">Antidote:</span> Naloxone 0.1–0.2 mg IV.</p>
+        </div>
+        </body></html>
